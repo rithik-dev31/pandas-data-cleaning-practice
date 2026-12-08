@@ -1,0 +1,125 @@
+OrderID,CustomerName,Age,City,Product,Category,Quantity,UnitPrice,OrderDate,PaymentMethod,OrderStatus
+ORD0001,Divya,32.0,Chennai,Pen Pack,Stationery,1.0,108.0,2025-05-21,UPI,Delivered
+ORD0002,Priya,31.0,Chennai,Backpack,Accessories,4.0, INR 899 ,2025-01-16,UPI,Pending
+ORD0003,Anu,55.0, chennai ,Pen Pack,Stationery,5.0,132.0,2025-04-23,UPI,Pending
+ORD0004,Karthik,,Erode,Pen Pack,Stationery,4.0,120.0,2025-05-23,UPI,Delivered
+ORD0005,Meena,34.0,Coimbatore,Water Bottle, electronics ,1.0,250.0,2025-06-26,Net Banking,Delivered
+ORD0006,Meena,41.0,Madurai,Water Bottle,Accessories,1.0,250.0,2025-11-18, upi ,Delivered
+ORD0007,  Priya ,24.0,Salem,Wireless Mouse,Electronics,2.0,499.0,2025-02-10,Cash,Returned
+ORD0008,Sneha,31.0,COIMBATORE,Pen Pack,Stationery,3.0,120.0,2025-07-09,Cash,Delivered
+ORD0009,Anu,42.0,Erode,Backpack,Accessories, 3 ,1299.0,2025-03-25,Card,Cancelled
+ORD0010,Rahul,35.0,Coimbatore,Wireless Mouse,Electronics,2.0,449.1,2025-06-11,Card, delivered 
+ORD0011,Anu,27.0,Erode,Keyboard,Electronics,4.0,988.9,17/04/2025,Card,Pending
+ORD0012,Rahul,55.0,Salem,Pen Pack,STATIONERY,5.0,120.0,2025-10-27,Cash,Pending
+ORD0013,Arun,25.0,Chennai,Keyboard,Electronics,5.0,988.9,2025-02-16,Card,Returned
+ORD0014,Meena,47.0, erode,Backpack,Accessories,1.0,1428.9,2025-07-15,Cash,Delivered
+ORD0015,Sneha,25.0,,Pen Pack,Stationery,1.0,120.0,2025-11-25,Net Banking,Pending
+ORD0016,Karthik,50.0,Coimbatore,Water Bottle,Accessories,1.0,₹499,2025-09-14,Cash,Pending
+ORD0017,Vikram,18.0,Madurai,Keyboard,Electronics,3.0,899.0,2025-10-04,CARD,Returned
+ORD0018,Divya,21.0,Chennai,Wireless Mouse,Electronics,1.0,499.0,2025-06-07,UPI,Delivered
+ORD0019,Karthik,,Tiruppur,Pen Pack,Stationery,4.0,108.0,2025-09-30,Net Banking,Pending
+ORD0020,Vikram,66.0,Tiruppur,Notebook,Stationery,5.0,88.0,2025-04-19,Card,Cancelled
+ORD0021,Anu,25.0,Chennai,Water Bottle,Accessories,3.0,275.0,2025-09-22,Card,PENDING
+ORD0022,Divya,18.0,Coimbatore,Notebook,Stationery,1.0,80.0,2025-10-29,UPI,Pending
+ORD0023,Vikram,33.0,Erode,Wireless Mouse,Electronics,,499.0,2025-02-06,Net Banking,Pending
+ORD0024,Anu,69.0,Salem,Backpack,Accessories,2.0,1428.9,2025-05-05,Card,Delivered
+ORD0025,Rahul,47.0,MADURAI ,Wireless Mouse,Electronics,4.0,499.0,2025-08-05,UPI,Delivered
+ORD0026,Divya,30.0,Chennai,Wireless Mouse,Electronics,4.0,499.0,2025-02-25,Net Banking,Pending
+ORD0027,Divya,-4.0,Salem,Water Bottle,Accessories,2.0,250.0,2025-08-25,UPI,Delivered
+ORD0028,Divya,28.0,Salem,Pen Pack,Stationery,5.0,108.0,2025/06/09,Net Banking,Returned
+ORD0029,Rahul,18.0,Salem,Keyboard,Electronics,4.0,809.1,2025-03-26,Cash,Returned
+ORD0030,Divya,36.0,Chennai,Notebook,accessories ,4.0,88.0,2025-03-21,UPI,Delivered
+ORD0031,Meena,48.0,Madurai,Pen Pack,Stationery,3.0,108.0,2025-01-26,Card,Delivered
+ORD0032,Meena,22.0,,Backpack,Accessories,1.0,1299.0,2025-02-05,Card,Returned
+ORD0033,Meena,20.0,Madurai,Wireless Mouse,Electronics,5.0,499.0,2025-10-24,UPI,Returned
+ORD0034,Divya,60.0,Tiruppur,Pen Pack,Stationery,5.0,120.0,2025-05-14,net banking,Pending
+ORD0035,Manoj,47.0,Erode,Notebook,Stationery,4.0,80.0,2025-12-10,UPI,Delivered
+ORD0036,Vikram,31.0,Madurai,Water Bottle,Accessories,two,225.0,2025-02-07,Cash,Pending
+ORD0037,Manoj,28.0,Salem,Notebook,Stationery,1.0,80.0,2025-07-09,Cash,Delivered
+ORD0038,Priya,26.0,Erode,Pen Pack,Stationery,5.0,120.0,2025-12-06,UPI,Delivered
+ORD0039,Manoj,56.0,salem,Pen Pack,Stationery,5.0,120.0,2025-05-20,Cash,Pending
+ORD0040,Arun,23.0,Tiruppur,Pen Pack,Stationery,3.0,132.0,2025-05-09,Net Banking,Cancelled
+ORD0041,ARUN,28.0,Tiruppur,Wireless Mouse,Electronics,1.0,499.0,2025-03-08,Net Banking,Returned
+ORD0042,Karthik,52.0,Coimbatore,Backpack,Accessories,1.0,1169.1,2025-02-08,Cash,Pending
+ORD0043,Sneha,68.0,Coimbatore,Water Bottle,Accessories,2.0,225.0,2025-06-07,Cash,Pending
+ORD0044,Vikram,44.0,Madurai,Pen Pack,Stationery,2.0,"1,299",2025-07-01,Card,Pending
+ORD0045,Karthik,65.0,Erode,Keyboard,Electronics,2.0,988.9,2025-01-13,Net Banking,Pending
+ORD0046,Arun,48.0,Chennai,Notebook,Stationery,2.0,72.0,2025-07-15,Card,returned
+ORD0047,Arun,60.0,Chennai,Notebook,Stationery,3.0,80.0,2025-04-25,Net Banking,Cancelled
+ORD0048,Vikram,43.0,Tiruppur,Notebook,Stationery,-2,80.0,2025-06-29,Cash,Delivered
+ORD0049,Manoj,20.0,Coimbatore,Wireless Mouse,Electronics,3.0,499.0,2025-10-25,Net Banking,Cancelled
+ORD0050,Vikram,25.0,Salem,Pen Pack,Stationery,3.0,132.0,2025-11-07,Card,Cancelled
+ORD0051,Vikram,61.0,Tiruppur,Wireless Mouse,Electronics,4.0,449.1,2025-09-24,Card,Cancelled
+ORD0052,Sneha,60.0,Coimbatore,Water Bottle,Accessories,1.0,250.0,2025-11-16,Cash,Cancelled
+ORD0053,Manoj,,Chennai,Pen Pack,Stationery,4.0,120.0,2025-07-26,Card,Returned
+ORD0054,Meena,37.0,Salem,Pen Pack,Stationery,4.0,120.0,2025-11-12,UPI,Cancelled
+ORD0055,Meena,59.0,Erode,Notebook,Stationery,2.0,88.0,2025-10-24,Net Banking,Returned
+ORD0056,Priya,36.0,Madurai,Water Bottle,Accessories,2.0,275.0,2025-03-28,Cash,Delivered
+ORD0057,Karthik,19.0,Coimbatore,Keyboard,ELECTRONICS,3.0,899.0,2025-04-12,Card,Returned
+ORD0058,Meena,30.0,Tiruppur,Backpack,Accessories,1.0,1428.9,2025-08-01,Net Banking,Returned
+ORD0059,Arun,145.0,Coimbatore,Water Bottle,Accessories,2.0,250.0,2025-12-02,Net Banking,Pending
+ORD0060,Vikram,33.0,Coimbatore,Keyboard,Electronics,5.0,988.9,2025-01-26,Net Banking,Pending
+ORD0061,Meena,70.0,Tiruppur,Water Bottle,Accessories,5.0,250.0,2025-08-15,Net Banking,Returned
+ORD0062,Divya,58.0,,Keyboard,Electronics,4.0,988.9,2025-05-13,Net Banking,Pending
+ORD0063,Divya,35.0,Erode,Notebook,Stationery,4.0,72.0,2025-05-27,Cash,Delivered
+ORD0064,Karthik,63.0,Chennai,Keyboard,Electronics,2.0,899.0,2025-07-16,UPI,Returned
+ORD0065,Arun,31.0,Salem,Water Bottle,Accessories,3.0,275.0,22-08-2025,Net Banking,Delivered
+ORD0066,Sneha,37.0,Salem,Backpack,Accessories,4.0,1428.9,2025-01-04,Net Banking,Pending
+ORD0067,Anu,19.0,Salem,Water Bottle,Accessories,2.0,250.0,2025-08-12,Cash,Returned
+ORD0068,Meena,52.0,Coimbatore,Pen Pack,Stationery,2.0,,2025-03-07,Net Banking,Delivered
+ORD0069,Karthik,21.0,Erode,Wireless Mouse,Electronics,4.0,499.0,2025-08-25,Net Banking,Cancelled
+ORD0070,Rahul,35.0,Salem,Keyboard,Electronics,4.0,899.0,2025-06-22,Cash,Delivered
+ORD0071,Divya,59.0,Coimbatore,Water Bottle,Accessories,1.0,225.0,2025-06-29,UPI,Delivered
+ORD0072,Karthik,33.0,Chennai,Keyboard,Electronics,2.0,809.1,2025-11-15,cash ,Delivered
+ORD0073,Manoj,67.0,Erode,Backpack,Accessories,2.0,1428.9,2025-12-25,Card,Delivered
+ORD0074,Arun,37.0,Madurai,Keyboard,Electronics,4 units,809.1,2025-10-24,Net Banking,Returned
+ORD0075,Divya,24.0,Tiruppur,Pen Pack,Stationery,2.0,108.0,2025-10-31,Cash,Delivered
+ORD0076,Rahul,60.0,Erode,Backpack,Accessories,1.0,1299.0,2025-09-30,UPI,Cancelled
+ORD0077,Rahul,41.0,Tiruppur,Wireless Mouse,Electronics,4.0,548.9,2025-02-24,Net Banking,Pending
+ORD0078,meena  ,67.0,Salem,Water Bottle,Accessories,2.0,250.0,2025-11-12,Net Banking,Returned
+ORD0079,Divya,23.0,Erode,Pen Pack,Stationery,5.0,120.0,2025-06-15,Net Banking,Pending
+ORD0080,Arun,49.0,Erode,Water Bottle,Accessories,5.0,unknown,2025-06-22,Card,Returned
+ORD0081,Manoj,56.0,Tiruppur,Keyboard,Electronics,3.0,899.0,2025-06-24,Cash,Delivered
+ORD0082,Rahul,49.0,Madurai,Backpack,Accessories,2.0,1169.1,2025-05-04,Card,Returned
+ORD0083,Priya,36.0,Chennai,Pen Pack,Stationery,4.0,132.0,2025-01-09,Net Banking,Pending
+ORD0084,Vikram,51.0,Erode,Notebook,Stationery,5.0,80.0,2025-08-31,Net Banking,CANCELLED
+ORD0085,Manoj,32.0,Coimbatore,Notebook,Stationery,4.0,80.0,2025-06-06,Card,Cancelled
+ORD0086,Divya,65.0,Salem,Wireless Mouse,Electronics,5.0,499.0,2025-04-09,Cash,Cancelled
+ORD0087,Sneha,29.0,Erode,Wireless Mouse,Electronics,2.0,499.0,2025-04-27,UPI,Pending
+ORD0088,Manoj,62.0,Chennai,Notebook,Stationery,1.0,72.0,2025-10-11,Net Banking,Delivered
+ORD0089,Anu,46.0,Erode,Wireless Mouse,Electronics,5.0,499.0,,Card,Delivered
+ORD0090,Rahul,49.0,Coimbatore,Notebook,Stationery,4.0,72.0,2025-02-03,UPI,Pending
+ORD0091,Divya,25.0,Madurai,Keyboard,Electronics,5.0,899.0,2025-02-13,Net Banking,Pending
+ORD0092,Manoj,55.0,Salem,Backpack,Accessories,4.0,-250,2025-08-15,Cash,Delivered
+ORD0093,Divya,34.0,Tiruppur,Backpack,Accessories,1.0,1299.0,2025-11-17,UPI,Pending
+ORD0094,Arun,44.0,Salem,Keyboard,Electronics,2.0,809.1,2025-03-22,Net Banking,Cancelled
+ORD0095,   ,22.0,Tiruppur,Wireless Mouse,Electronics,2.0,499.0,2025-05-25,Card,Cancelled
+ORD0096,Priya,52.0,Chennai,Pen Pack,Stationery,5.0,120.0,2025-08-06,Card,Cancelled
+ORD0097,Manoj,56.0,Tiruppur,Keyboard,Electronics,1.0,809.1,2025-03-26,Cash,Returned
+ORD0098,Rahul,35.0,Madurai,Wireless Mouse,Electronics,4.0,499.0,2025-12-25,Net Banking,Returned
+ORD0099,Sneha,56.0,Erode,Wireless Mouse,Electronics,5.0,449.1,2025-08-10,UPI,Delivered
+ORD0100,Manoj,54.0,Coimbatore,Keyboard,Electronics,5.0,809.1,2025-12-11,Card,Returned
+ORD0101,Meena,45.0,Tiruppur,Backpack,Accessories,4.0,1299.0,2025-04-03,Net Banking,Delivered
+ORD0102,Sneha,60.0,Coimbatore,Water Bottle,Accessories,3.0,275.0,2025-06-20,Card,Cancelled
+ORD0103,Rahul,70.0,Madurai,Water Bottle,Accessories,4.0,250.0,2025-12-06,,Returned
+ORD0104,Priya,67.0,Salem,Wireless Mouse,Electronics,3.0,499.0,2025-06-15,UPI,Returned
+ORD0105,Sneha,57.0,Salem,Water Bottle,Accessories,1.0,250.0,2025-15-40,Net Banking,Delivered
+ORD0106,Anu,62.0,Salem,Keyboard,Electronics,3.0,899.0,2025-05-28,UPI,Delivered
+ORD0107,Manoj,53.0,Coimbatore,Pen Pack,Stationery,5.0,120.0,2025-03-23,Net Banking,Delivered
+ORD0108,Karthik,49.0,Tiruppur,Keyboard,Electronics,1.0,988.9,2025-03-02,Cash,Cancelled
+ORD0109,Anu,53.0,Chennai,Water Bottle,Accessories,4.0,275.0,2025-05-05,Net Banking,Pending
+ORD0110,Manoj,67.0,Salem,Backpack,Accessories,5.0,1299.0,2025-02-05,Cash,
+ORD0111,Meena,60.0,Salem,Wireless Mouse,Electronics,3.0,499.0,2025-10-28,Card,Returned
+ORD0112,Vikram,66.0,Madurai,Backpack,Accessories,4.0,1299.0,2025-06-20,Net Banking,Returned
+ORD0113,Rahul,32.0,Salem,Notebook,Stationery,2.0,80.0,2025-10-20,UPI,Cancelled
+ORD0114,Karthik,49.0,Coimbatore,Pen Pack,Stationery,4.0,132.0,2025-07-17,Card,Cancelled
+ORD0115,Anu,18.0,Tiruppur,Wireless Mouse,Electronics,4.0,449.1,2025-09-27,Card,Returned
+ORD0116,Manoj,39.0,Madurai,Pen Pack,Stationery,2.0,108.0,2025-08-29,Net Banking,Delivered
+ORD0117,Anu,52.0,Coimbatore,Notebook,Stationery,5.0,88.0,not available,UPI,Pending
+ORD0118,Rahul,24.0,Tiruppur,Pen Pack,Stationery,3.0,120.0,2025-02-16,UPI,Returned
+ORD0119,Sneha,68.0,Coimbatore,Keyboard,Electronics,3.0,809.1,2025-01-24,Cash,Cancelled
+ORD0120,Vikram,44.0,Madurai,Notebook,Stationery,4.0,80.0,2025-05-06,Card,Pending
+ORD0013,Arun,25.0,Chennai,Keyboard,Electronics,5.0,988.9,2025-02-16,Card,Returned
+ORD0040,Arun,23.0,Tiruppur,Pen Pack,Stationery,3.0,132.0,2025-05-09,Net Banking,Cancelled
+ORD0087,Sneha,29.0,Erode,Wireless Mouse,Electronics,2.0,499.0,2025-04-27,UPI,Pending
+ORD0026,Divya,30.0,Chennai,Wireless Mouse,Electronics,4.0,499.0,2025-02-25,Net Banking,Returned

@@ -1,0 +1,5 @@
+|-- datasets
+    |-- retail_orders_messy_practice.csv
+|-- notebooks
+    |-- day_1_retail_data_cleaning.ipynb
+|-- README.md
