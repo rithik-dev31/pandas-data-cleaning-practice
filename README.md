@@ -14,8 +14,7 @@ The goal of this repository is to develop practical data-cleaning skills, unders
 ## Topics Practised
 
 - Data inspection and exploration
-- Identifying missing values
-- Handling missing values
+- Identifying and handling missing values
 - Detecting duplicate records
 - Standardizing categorical data
 - Handling inconsistent text formats
@@ -23,6 +22,9 @@ The goal of this repository is to develop practical data-cleaning skills, unders
 - Handling invalid numerical values
 - Working with date columns
 - Investigating data using `groupby()` and `value_counts()`
+- Group-based missing-value investigation
+- Business-rule-based data investigation
+- Validating relationships between columns
 
 ## Repository Structure
 
@@ -30,21 +32,41 @@ The goal of this repository is to develop practical data-cleaning skills, unders
 pandas-data-cleaning-practice/
 │
 ├── datasets/
-│   └── retail_orders_messy_practice.csv
+│   ├── retail_orders_messy_practice.csv
+│   └── hotel_bookings_messy_practice.csv
 │
 ├── notebooks/
-│   └── day_1_retail_data_cleaning.ipynb
+│   ├── day_1_retail_data_cleaning.ipynb
+│   └── day_2_hotel_data_cleaning.ipynb
 │
 └── README.md
 ```
 
-## Practice Dataset
+## Practice Datasets
 
-**Dataset:** Retail Orders
+### Day 1: Retail Orders
 
-This dataset is synthetically generated for hands-on data-cleaning practice.
+A synthetic retail orders dataset used to practise:
 
-It contains different types of data-quality issues that help practise identifying, investigating, and handling messy data.
+- Missing-value handling
+- Categorical standardization
+- Numeric data cleaning
+- Date conversion
+- Duplicate investigation
+
+### Day 2: Hotel Bookings
+
+A synthetic hotel booking dataset used to practise:
+
+- Customer and booking data investigation
+- Numeric and currency formatting
+- Date validation
+- Missing-value investigation
+- Duplicate booking identification
+- Business-rule validation
+- Checking relationships between room rates, nights and total amounts
+
+Both datasets are synthetically generated for educational and hands-on practice.
 
 ## Learning Approach
 
@@ -69,7 +91,7 @@ My approach is to understand the dataset before making any cleaning decisions.
 
 Ongoing learning and practice.
 
-This repository will be updated regularly as I work with different datasets and improve my data-cleaning and data-quality skills.
+This repository will be updated regularly as I work with different datasets, improve my data-cleaning techniques, and develop stronger business-oriented problem-solving skills.
 
 ---
 

@@ -1,5 +1,7 @@
 |-- datasets
+    |-- hotel_bookings_messy_practice.csv
     |-- retail_orders_messy_practice.csv
 |-- notebooks
     |-- day_1_retail_data_cleaning.ipynb
+    |-- day_2_hotel_data_cleaning.ipynb
 |-- README.md

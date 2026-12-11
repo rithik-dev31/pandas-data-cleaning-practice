@@ -1,0 +1,154 @@
+BookingID,GuestName,Age,City,RoomType,Guests,Nights,RoomRate,TotalAmount,CheckInDate,CheckOutDate,BookingSource,PaymentMethod,BookingStatus
+B0087,Arun Kumar,57.0,Chennai,Suite,5.0,7,5300.0,37100,2026-10-01,2026-10-08,Walk-in,Credit Card,Confirmed
+B0024,Anitha,50.0,Erode,Suite,1.0,1,5000.0,5000,2026-10-05,2026-10-06,Website,Net Banking,Confirmed
+B0063,Karthik R,30.0,Coimbatore,Deluxe,1.0,2,2800.0,5600,29-Apr-2026,2026-05-01,Travel Agent,Debit Card,No-Show
+B0095,Divya,51.0,Erode,Deluxe,2.0,7, INR 2800 ,19600,,2026-06-24,Mobile App,Debit Card,Cancelled
+B0053,Divya,32.0,Madurai, standard ,1.0,8,2100.0,16800,2026-02-11,2025-12-01,Website,UPI,Checked-In
+B0125,Anitha,22.0,Hyderabad, suite ,2.0,8,5200.0,41600,16/10/2026,2026-10-24,Walk-in,Debit Card,No-Show
+B0140,Anitha,57.0,Chennai,Family,4.0,5,3900.0,19500,2026-01-20,2026-01-25,Website,Debit Card,Checked-In
+B0116,Priya S,74.0,Chennai,Suite,3.0,3,5200.0,15600,2026-06-24,2026-06-27,Mobile App,Net Banking,confirmed
+B0071,Meena,145,Coimbatore,Family,5.0,4,3700.0,14800,16/05/2026,2026-05-20,Mobile App,UPI,Confirmed
+B0124,Karthik R,66.0,Madurai,Deluxe,5.0,5,"2,800",14000,,2026-03-21,Mobile App,,Cancelled
+B0126,Anitha,20.0,Chennai,Standard,4.0,6,1800.0,10800,29/01/2026,2026-02-04,Walk-in,,Confirmed
+B0061,John Mathew,32.0,Hyderabad,Family,1.0,8,3700.0,29600,01-Sep-2026,2026-09-09,Mobile App,Debit Card,No-Show
+B0127,Arun Kumar,46.0,Erode, family ,5.0,7,4200.0,29400,17-Sep-2026,2026-09-24,Mobile App,Debit Card,No-Show
+B0094,Anitha,20.0,Erode, standard ,3.0,3,1600.0,4800,09/05/2026,2026-05-12,Mobile App,UPI,checked-out
+B0129,John Mathew,42.0,Hyderabad,Deluxe,3.0,8,2800.0,22400,13/08/2026,2026-08-21,WEBSITE, debit card ,Confirmed
+B0047,Divya,75.0,Erode,Deluxe,3.0,5,2800.0,14000,2026-02-09,2026-02-14,Mobile App,Credit Card,checked-in
+B0020,Meena,52.0,Hyderabad,Standard, 3 ,6,1800.0,10800,2026-07-26,2026-08-01,Travel Agent,Credit Card,Checked-Out
+B0021,Priya S,21.0,,Standard,5.0,4,1900.0,7600,25-Aug-2026,2026-08-29,WEBSITE,UPI,Checked-In
+B0008,Priya S,31.0,Erode,Suite,3.0,1,5300.0,5300,28-Apr-2026,2026-04-29,Walk-in,Credit Card,Cancelled
+B0135,John Mathew,69.0,Hyderabad,Deluxe,2.0,8,3100.0,24800,2026-05-26,2026-06-03,Walk-in,Net Banking,Cancelled
+B0088,John Mathew,75.0,Chennai,Standard,2.0,2,1900.0,3800,2026-08-11,2026-08-13,Walk-in,UPI,Checked-Out
+B0022,Rahul,75.0,Chennai, family ,2.0,7,4000.0,28000,2026-03-27,2026-04-03,Travel Agent,UPI,Cancelled
+B0078,Anitha,58.0,Hyderabad,Deluxe,3.0,1,3100.0,3100,2026-07-31,2026-08-01,Mobile App,Debit Card,No-Show
+B0128,Divya,63.0,Chennai,Standard,1.0,3, INR 1900 ,5700,01-Sep-2026,2026-09-04,MOBILE APP,UPI,Checked-In
+B0027,Priya S,22.0,Erode, family ,5.0,1,4200.0,4200,2026-02-07,2026-02-08,Walk-in,Credit Card,checked-out
+B0147,Meena,36.0,Bengaluru,Family,1.0,7,3900.0,27300,2026-06-08,2026-06-15,Walk-in,Debit Card,Confirmed
+B0043,Meena,63.0,Madurai,Family,5.0,2,4000.0,8000,01/09/2026,2026-09-03,Travel Agent,Cash,Checked-In
+B0015,Karthik R,34.0,ERODE,Deluxe,5.0,3,2900.0,8700,05-Feb-2026,2026-02-08,TRAVEL AGENT,Credit Card,No-Show
+B0045,Divya,66.0,HYDERABAD,Family,4.0,2,3900.0,999,08-May-2026,2026-05-10,Travel Agent,Net Banking,Cancelled
+B0118,Arun Kumar,32.0,Hyderabad, family ,,5,4200.0,21000,26-Feb-2026,2026-03-03,Website,UPI,Checked-In
+B0048,Rahul,39.0,,Deluxe,4.0,3,2600.0,7800,16/07/2026,2026-07-19,Travel Agent,UPI,Checked-In
+B0003,John Mathew,27.0,COIMBATORE,Deluxe,3.0,1,₹2900,2900,23/05/2026,2026-05-24,Website,UPI,Cancelled
+B0082,John Mathew,70.0,Chennai,Suite,3.0,2,5300.0,10600,11/03/2026,2026-03-13,Walk-in,Net Banking,No-Show
+B0041,Meena,50.0,Hyderabad, family ,4.0,6,4000.0,24000,09-Aug-2026,2026-08-15,Mobile App, upi ,Checked-Out
+B0139,,71.0,Madurai,Deluxe,3.0,6,2600.0,15600,11-Feb-2026,2026-02-17,Walk-in,Credit Card,Checked-In
+B0075,Rahul,145,HYDERABAD,Suite,5.0,8,5200.0,41600,2026-09-23,2026-10-01,Travel Agent,Debit Card,Cancelled
+B0011,John Mathew,-3,Chennai,Family,4.0,7,4200.0,29400,02-Feb-2026,2026-02-09,Website,,checked-out
+B0131,Rahul,59.0,Bengaluru,Standard,5.0,3,1800.0,5400,2026-07-20,2026-07-23,Website,Cash,No-Show
+B0089,Rahul,54.0,Madurai,Family,2.0,6,3900.0,23400,2026-07-03,2026-07-09,Mobile App,Credit Card,Confirmed
+B0115,Priya S,65.0,,Standard,1.0,7,1800.0,12600,2026-03-15,2026-03-22,Travel Agent,Cash,Cancelled
+B0046,John Mathew,67.0,,Family,2.0,8,3900.0,31200,23/03/2026,2026-03-31,MOBILE APP,Debit Card,cancelled
+B0102,Priya S,72.0,Hyderabad,Family,2.0,1,,3900,2026-07-03,2026-07-04,Mobile App, net banking ,Confirmed
+B0042,Meena,69.0,Coimbatore,Standard,3.0,6,1800.0,10800,2026-09-21,2026-09-27,Website,UPI,Checked-In
+B0069,Meena,29.0,Erode,Suite,2.0,4,5000.0,20000,2026-04-17,2026-04-21,Mobile App,UPI,Cancelled
+B0092,Meena,42.0,Erode,Family,unknown,4,4000.0,16000,04/06/2026,2026-06-08,Walk-in,Debit Card,Confirmed
+B0122,Rahul,51.0,Chennai,Deluxe,5.0,2,2900.0,5800,12/08/2026,2026-08-14,Walk-in,Debit Card,Checked-In
+B0039,John Mathew,60.0,HYDERABAD,Suite,3.0,6,5000.0,30000,05/02/2026,2026-02-11,Travel Agent,Debit Card,No-Show
+B0109,Rahul,46.0,Coimbatore,Standard,2.0,2,"2,100",4200,09/08/2026,2026-08-11,Walk-in,,Cancelled
+B0004,Arun Kumar,64.0,Hyderabad,Suite,-2,6,5500.0,33000,19-Feb-2026,2026-02-25,Website,Cash,Confirmed
+B0084,Arun Kumar,38.0,Madurai,Family,4.0,4,3900.0,15600,07/04/2026,2026-04-11,Travel Agent,Cash,Checked-In
+B0030,Anitha,34.0,Chennai,Deluxe,5.0,6,2800.0,16800,2026-04-18,2026-04-24,Travel Agent,Debit Card,Confirmed
+B0149,Karthik R,52.0,Bengaluru,Family,4.0,2,3700.0,7400,17/05/2026,2026-05-19,WEBSITE,UPI,Checked-Out
+B0018,Karthik R,-5,Erode,Family,5.0,5,3900.0,19500,02-May-2026,2026-05-07,Travel Agent,Credit Card,Cancelled
+B0023,Anitha,27.0,Coimbatore,Suite,5.0,8,5300.0,42400,16/05/2026,2026-05-24,Mobile App,UPI,No-Show
+B0037,Rahul,40.0,Madurai,Standard,5.0,5,1600.0,8000,02/04/2026,2026-04-07,Travel Agent, net banking ,No-Show
+B0038,Rahul,18.0,Erode, deluxe ,1.0,7,2800.0,19600,01-Mar-2026,2026-03-08,Mobile App,Debit Card,Cancelled
+B0056,Priya S,68.0,Erode,Standard,5.0,4,1800.0,7200,2026-02-08,2026-02-12,Walk-in,Net Banking,Cancelled
+B0148,Divya,29.0,Hyderabad,Family,4.0,7, INR 4000 ,28000,08-Jul-2026,2026-07-15,Travel Agent,Debit Card,No-Show
+B0055,Priya S,55.0,Chennai,Standard,4 guests,3,1800.0,5400,08/07/2026,2026-07-11,Travel Agent,Cash,Checked-In
+B0014,Meena,21.0,Coimbatore,Standard,3.0,1,1800.0,1800,08-Sep-2026,2026-09-09,Website,UPI,Cancelled
+B0145,Karthik R,20.0,BENGALURU,Standard,two,4,2100.0,8400,26-Jun-2026,2026-06-30,WALK-IN,Credit Card,Cancelled
+B0012,Anitha,18.0,Madurai,Suite,2.0,0,5300.0,10600,24-Jun-2026,2026-06-26,Walk-in,Net Banking,Checked-In
+B0090,Meena,47.0,Madurai,Family,2.0,4,4200.0,16800,15/07/2026,2026-07-19,TRAVEL AGENT,Debit Card,Confirmed
+B0050,Rahul,49.0,Chennai, family ,3.0,4,3900.0,15600,07/10/2026,2026-10-11,Walk-in,Cash,Checked-In
+B0097,Priya S,47.0,Bengaluru,Standard,5.0,7,1800.0,12600,16-Feb-2026,2026-02-23,Walk-in,Net Banking,Cancelled
+B0066,Arun Kumar,34.0,Hyderabad,Family,2.0,8,3900.0,31200,2026-08-29,2026-09-06,Website, cash ,Cancelled
+B0074,Arun Kumar,,Madurai,Deluxe,5.0,2,"3,100",6200,14/01/2026,2026-01-16,Website,Credit Card,Cancelled
+B0068,Rahul,37.0,Erode,Family,3.0,7,4000.0,28000,26-Apr-2026,2026-05-03,Website,Net Banking,Confirmed
+B0098,Divya,57.0,Coimbatore,Deluxe,1.0,2,2900.0,5800,10-Jul-2026,2026-07-12,Website,Cash,Checked-Out
+B0032,Karthik R,,Coimbatore,Suite,5.0,1, INR 5500 ,5500,2026-03-18,2026-02-30,Walk-in,Debit Card,Confirmed
+B0107,Rahul,61.0,Chennai,Standard,4.0,1,,1900,23/08/2026,2026-08-24,Travel Agent,UPI,Confirmed
+B0096,,66.0,Coimbatore,Standard,1.0,6,1900.0,11400,01-Jun-2026,2026-06-07,Travel Agent,Net Banking,Checked-Out
+B0028,Anitha,71.0,Erode, suite ,2.0,4,5200.0,20800,05-Feb-2026,2026-02-09,Walk-in,Net Banking,No-Show
+B0076,Rahul,62.0,Hyderabad,Standard,two,6,1800.0,10800,20/06/2026,2026-06-26,Travel Agent,Net Banking,Confirmed
+B0052,Anitha,38.0,BENGALURU,Family,2.0,5,,19500,26/01/2026,2026-01-31,Walk-in,Cash,Checked-Out
+B0002,Arun Kumar,53.0,Coimbatore,Standard,2.0,1,1800.0,1800,17-Jan-2026,2026-01-18,Travel Agent,Credit Card,Cancelled
+B0017,Arun Kumar,32.0,Chennai,Deluxe,1.0,4,2600.0,10400,2026-10-11,2026-10-15,Walk-in,UPI,No-Show
+B0114,John Mathew,-3,Bengaluru,Suite,2.0,1,5000.0,5000,13/10/2026,2026-10-14,Walk-in,UPI,Checked-In
+B0093,Anitha,71.0,Bengaluru,Standard,1.0,5,2100.0,10500,2026-07-22,2026-07-27,Walk-in,Credit Card,Checked-In
+B0035,John Mathew,70.0,Coimbatore,Deluxe,3.0,4,2900.0,11600,2026-08-29,2026-09-02,Website,Credit Card,Cancelled
+B0112,John Mathew,40.0,Chennai,Standard,5.0,7,1800.0,12600,01-Jul-2026,2026-07-08,Mobile App,Credit Card,Cancelled
+B0086,Anitha,68.0,BENGALURU,Family,1.0,3,3900.0,11700,08/01/2026,2026-01-11,Travel Agent,,checked-out
+B0137,John Mathew,23.0,Coimbatore,Standard,1.0,6,2100.0,12600,04/09/2026,2026-09-10,Travel Agent,Net Banking,Checked-In
+B0044,Karthik R,69.0,Madurai,Standard,2.0,1,1900.0,1900,17-Mar-2026,2026-03-18,Travel Agent,UPI,No-Show
+B0117,Anitha,44.0,Bengaluru,Family,4.0,5,4000.0,20000,2026-02-11,2026-02-16,Website,Debit Card,Cancelled
+B0040,John Mathew,-3,Erode,Family,2.0,4,4000.0,16000,not available,2026-03-11,Walk-in, debit card ,Checked-In
+B0048,Rahul,39.0,,Deluxe,4.0,3,2600.0,7800,16/07/2026,2026-07-19,Travel Agent,UPI,Checked-In
+B0079,Arun Kumar,,ERODE,Family,1.0,5,4000.0,20000,2026-03-09,2026-03-14,Mobile App,Debit Card,No-Show
+B0104,John Mathew,69.0,Coimbatore,Suite,2.0,1, INR 5200 ,5200,2026-03-17,2026-03-18,Website, credit card ,Confirmed
+B0065,Karthik R,,Hyderabad,Standard, 3 ,1,2100.0,2100,2026-05-21,2026-05-22,Website,Net Banking,Checked-Out
+B0142,Arun Kumar,58.0,Erode,Family,5.0,2,4200.0,8400,02-Feb-2026,2026-02-04,Mobile App,Credit Card,Checked-Out
+B0025,Priya S,74.0,Erode,Standard,4.0,2,1800.0,3600,2026-04-06,2026-04-08,Website,Net Banking,Confirmed
+B0136,Rahul,28.0,Coimbatore,Family,5.0,5,4200.0,21000,25-Aug-2026,2026-08-30,Mobile App,Debit Card,Confirmed
+B0059,Divya, thirty ,Hyderabad,Suite, 3 ,7,5000.0,35000,2026-08-26,2026-09-02,Walk-in,Debit Card,Checked-Out
+B0009,Meena,65.0,Erode,Deluxe,2.0,8,2800.0,22400,22-Jul-2026,2026-07-30,Walk-in,Net Banking,Cancelled
+B0034,Meena,35.0,Coimbatore,Deluxe,4.0,1,2800.0,2800,31-Jul-2026,2026-08-01,Website,Cash,Confirmed
+B0072,Anitha,62.0,Bengaluru,Suite,,5,₹5300,26500,26-Mar-2026,2026-03-31,Travel Agent,Debit Card,No-Show
+B0067,John Mathew,23.0,Coimbatore,Deluxe,5.0,1,2800.0,2800,2026-02-07,2026-02-08,Travel Agent,Net Banking,no-show
+B0138,Arun Kumar,44.0,Chennai,Deluxe,3.0,2,2900.0,5800,12/08/2026,2026-08-14,Walk-in,Credit Card,Cancelled
+B0080,Anitha,25.0,MADURAI,Standard,1.0,7,1800.0,12600,2026-01-08,2026-01-15,TRAVEL AGENT,Debit Card,No-Show
+B0106,Priya S,46.0,Erode,Family,5.0,8,3900.0,31200,2026-02-02,2026-02-10,Website,Net Banking,Checked-Out
+B0064,Meena,41.0,Coimbatore,Standard,3.0,5,1800.0,9000,26/09/2026,2026-10-01,WEBSITE,Net Banking,Checked-In
+B0105,John Mathew,21.0,COIMBATORE,Suite,2.0,4,5000.0,20000,03-Jul-2026,2026-07-07,Travel Agent,Net Banking,Confirmed
+B0144,,41.0,Bengaluru,Family,1.0,1,4000.0,4000,04-Feb-2026,2026-02-05,Website,Debit Card,Confirmed
+B0033,Rahul,57.0,Madurai,Deluxe,3.0,4,2600.0,10400,2026-07-03,2026-07-07,Mobile App,Credit Card,Checked-In
+B0026,Meena,34.0,Hyderabad,Suite,3.0,6,-1500,31200,2026-08-03,2026-08-09,Walk-in,Cash,Checked-Out
+B0103,Meena,22.0,Erode,Deluxe,5.0,6,2800.0,16800,2026-01-26,2026-02-01,Mobile App,Credit Card,Checked-Out
+B0146,Arun Kumar,36.0,Coimbatore,Deluxe,4.0,3,2600.0,7800,2026-09-03,2026-09-06,Mobile App,UPI,Checked-Out
+B0119,Divya,,CHENNAI,Deluxe,3.0,4,2800.0,11200,04/06/2026,2026-06-08,Travel Agent,Credit Card,Checked-In
+B0031,Anitha,53.0,Madurai,Deluxe,,6,2800.0,16800,02/01/2026,2026-01-08,Website,,Confirmed
+B0077,Priya S,,Hyderabad,Suite,3.0,2,5200.0,10400,21-Aug-2026,2026-08-23,Website,Net Banking,Cancelled
+B0023,Anitha,27.0,Coimbatore,Suite,5.0,8,5300.0,42400,16/05/2026,2026-05-24,Mobile App,UPI,No-Show
+B0100,Karthik R,unknown,Hyderabad,Suite,4.0,8,5500.0,44000,18-Jul-2026,2026-07-26,Website,Cash,
+B0058,John Mathew,38.0,Coimbatore,Family,4.0,5, INR 4000 ,20000,2026-04-01,2026-04-06,Walk-in,Cash,
+B0108,Divya,42.0,Erode,Standard,3.0,3,1800.0,5400,14-Jun-2026,2026-06-17,Walk-in,Cash,No-Show
+B0070,John Mathew,63.0,Bengaluru,Suite,2.0,8,5000.0,40000,19-Aug-2026,2026-08-27,Travel Agent,UPI,Checked-In
+B0133,Arun Kumar,60.0,Bengaluru, standard ,5.0,5,2100.0,10500,09-Feb-2026,2026-02-14,Mobile App, net banking ,Cancelled
+B0001,Karthik R,65.0,Chennai,Suite,2.0,1,5200.0,5200,27-Feb-2026,2026-02-28,WEBSITE,Net Banking,Cancelled
+B0110,John Mathew,41.0,Coimbatore,Suite,3.0,2,5300.0,10600,01-Aug-2026,2026-08-03,Travel Agent,UPI,Confirmed
+B0132,Meena,39.0,Hyderabad,Suite,2.0,1,,5200,2026-07-05,2026-07-06,MOBILE APP,Credit Card,Checked-In
+B0010,Anitha,23.0,Chennai,Suite,2.0,7,5200.0,36400,2026-10-26,2026-11-02,Mobile App,Credit Card,cancelled
+B0029,Priya S,74.0,Chennai,Standard,3.0,5,1800.0,9000,05-Jan-2026,2026-01-10,Mobile App,Debit Card,Checked-Out
+B0091,Divya,55.0,Bengaluru,Deluxe,4.0,5,2600.0,13000,27-Aug-2026,2026-09-01,Travel Agent,Debit Card,Cancelled
+B0141,John Mathew,25.0,CHENNAI,Standard,2.0,7,1800.0,12600,2026-03-18,2026-03-25,Travel Agent,Net Banking,Cancelled
+B0007,John Mathew,58.0,Madurai,Deluxe,4.0,4,2900.0,11600,29-Mar-2026,2026-04-02,Mobile App,Debit Card,Confirmed
+B0016,Anitha,25.0,Coimbatore,Family,4.0,5,3900.0,19500,2026-04-13,2026-04-18,Website,Debit Card,nan
+B0083,Divya,39.0,Erode,Family,4.0,3,4200.0,12600,08-Sep-2026,2026-09-11,Travel Agent,Cash,Checked-Out
+B0130,Karthik R,39.0,Chennai,Family,3.0,2,,7800,18-Jun-2026,2026-06-20,Mobile App,Debit Card,Checked-Out
+B0013,Meena,27.0,BENGALURU,Suite,5.0,2,5500.0,11000,2026-09-17,2026-09-19,Website,Net Banking,Checked-Out
+B0150,Karthik R,62.0,,Family,4.0,5,4200.0,21000,01/06/2026,2026-06-06,Travel Agent,UPI,Checked-Out
+B0036,Rahul,61.0,Erode,Standard,3.0,5, INR 1800 ,9000,18/06/2026,2026-06-23,Website,UPI,Checked-Out
+B0081,Anitha,53.0,COIMBATORE,Family,2.0,7,4000.0,28000,20/05/2026,2026-05-27,Mobile App,Net Banking,No-Show
+B0006,Karthik R,41.0,Bengaluru, suite ,3.0,7,5300.0,37100,2026-02-21,2026-02-28,Walk-in,UPI,No-Show
+B0054,Anitha,60.0,Chennai,Deluxe,2.0,1,₹2800,2800,13-Apr-2026,2026-04-14,Mobile App,Cash,Checked-Out
+B0143,Rahul,29.0,Madurai,Suite,5.0,1,5200.0,5200,08-Aug-2026,2026-08-09,Website,Net Banking,Checked-Out
+B0051,Arun Kumar,23.0,Madurai,Standard,5.0,3,1900.0,5700,28/08/2026,2026-08-31,Mobile App,Cash,Checked-In
+B0019,Divya,145,Hyderabad,Standard,4.0,4,1600.0,6400,28/07/2026,2026-08-01,Website,UPI,Confirmed
+B0134,Anitha,20.0,Hyderabad,Deluxe,2.0,3,3100.0,9300,20/03/2026,2026-03-23,Mobile App,Cash,
+B0120,Arun Kumar,45.0,Chennai, suite ,4.0,4,5000.0,20000,14/07/2026,2026-07-18,Website,Debit Card,No-Show
+B0060,Priya S,33.0,Madurai,Standard,2.0,5,2100.0,10500,24/05/2026,2026-05-29,Travel Agent,Net Banking,Checked-In
+B0085,Divya,73.0,,Deluxe,5.0,1,3100.0,3100,11/09/2026,2026-09-12,Website,Net Banking,Cancelled
+B0101,Anitha,46.0,Coimbatore,Standard,2.0,5,1800.0,9000,28/07/2026,2026-08-02,Website,Debit Card,No-Show
+B0009,Meena,65.0,Erode,Deluxe,2.0,8,2800.0,22400,22-Jul-2026,2026-07-30,Walk-in,Net Banking,Cancelled
+B0123,Meena,75.0,Bengaluru,Standard,1.0,3,2100.0,6300,20/06/2026,2026-06-23,Mobile App,Credit Card,Confirmed
+B0061,Divya,40.0,MADURAI,Suite,two,8,5300.0,42400,08/07/2026,2026-07-16,Walk-in,Debit Card,Checked-Out
+B0111,Karthik R,53.0,Chennai,Family,3.0,2,3700.0,7400,,2026-02-15,Walk-in,UPI,Cancelled
+B0073,Arun Kumar,74.0,Hyderabad,Family,5.0,8,3700.0,29600,04-Oct-2026,2026-10-12,Walk-in, net banking ,Checked-Out
+B0099,John Mathew,49.0,Chennai,Deluxe,1.0,2,2600.0,5200,2026-07-29,2026-07-31,Mobile App,Net Banking,Checked-In
+B0121,Rahul,19.0,Bengaluru,Family,1.0,7,3900.0,27300,,2026-08-15,Travel Agent,Debit Card,Confirmed
+B0113,Priya S,66.0,Bengaluru,Suite,3.0,2,"5,500",11000,25-Apr-2026,2026-04-27,Mobile App,Cash,No-Show
+B0049,Anitha,18.0,BENGALURU,Standard,4.0,7,2100.0,14700,04/08/2026,2026-08-11,Travel Agent,Cash,No-Show
+B0005,Priya S,20.0,Madurai,Suite,2.0,5,5500.0,27500,2026-10-10,2026-10-15,Walk-in, upi ,Checked-In
+B0057,Anitha,24.0,Hyderabad,Suite,4.0,2,5000.0,10000,09/07/2026,2026-07-11,Travel Agent,Credit Card,Cancelled
